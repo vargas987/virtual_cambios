@@ -1,0 +1,21 @@
+# Variables de entorno y credenciales
+.env
+*.pem
+*.key
+credentials
+aws-credentials
+
+# Dependencias
+node_modules/
+
+# Sistema operativo
+.DS_Store
+
+# Respaldos y archivos comprimidos
+backups/
+*.zip
+*.tar.gz
+
+# Terraform (si se llegara a utilizar)
+terraform.tfstate
+.terraform/

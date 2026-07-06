@@ -1,0 +1,10 @@
+Servicio,Recurso,Cantidad,Uso mensual estimado,Costo unitario USD,Costo mensual USD,Observaciones
+EC2,Instancia t3.micro,2,730 horas c/u,0.0104,15.18,Puede reducirse con Auto Scaling segun demanda
+EBS,Volumen gp3 20 GB,2,20 GB c/u,0.08,3.20,Asociado a cada instancia EC2
+RDS,db.t3.micro (MySQL/MariaDB),1,730 horas,0.017,12.41,No incluye Multi-AZ
+RDS,Almacenamiento gp2 20 GB,1,20 GB,0.115,2.30,Escalable segun necesidad real
+S3,Almacenamiento estandar,1,5 GB,0.023,0.12,Costo bajo en etapas iniciales
+ALB,Application Load Balancer,1,730 horas + LCU,0.0225,16.43,Incluye costo base; LCU varia segun trafico
+CloudWatch,Metricas y alarmas basicas,1,Metricas estandar + 2-4 alarmas,N/A,2.00,Costo bajo salvo metricas personalizadas
+Transferencia de datos,Salida a Internet,1,10 GB estimados,0.09,0.90,Depende del trafico real del sitio
+Total,,,,,51.54,Valor referencial sujeto a verificacion en AWS Pricing Calculator
